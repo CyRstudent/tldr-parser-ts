@@ -1,6 +1,6 @@
 {
 	"name": "tldr-parser-ts",
-	"version": "1.0.2",
+	"version": "1.0.3",
 	"description": "A TypeScript-based parser for the tldr CLI",
 	"keywords": [
 		"parser",
